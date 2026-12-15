@@ -15,8 +15,8 @@
 	"hasDependency": true,
 	"hasOwnDeamon": true,
 	"category": "communication",
-	"changelog": "https://doc.jeedom.com/#language#/plugins/communication/mail/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/communication/mail/",
+	"changelog": "https://doc.jeedom.com/plugins/communication/mail/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/communication/mail/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -34,6 +34,6 @@
 		"mobile",
 		"v4"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/communication/mail/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/communication/mail/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/communication/mail/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/communication/mail/beta/#language#/"
 }
